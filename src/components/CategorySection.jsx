@@ -1,7 +1,7 @@
-import React from 'react';
-import * as LucideIcons from 'lucide-react';
-import { motion } from 'framer-motion';
-import { categories } from '../data/products';
+import React from "react";
+import * as LucideIcons from "lucide-react";
+import { motion as Motion } from "framer-motion";
+import { categories } from "../data/products";
 
 const CategorySection = () => {
   return (
@@ -12,7 +12,8 @@ const CategorySection = () => {
             Shop by Category
           </h2>
           <p className="text-gray-500 font-medium max-w-2xl mx-auto">
-            Find exactly what you need with our curated collections of top-tier electronics.
+            Find exactly what you need with our curated collections of top-tier
+            electronics.
           </p>
         </div>
 
@@ -20,7 +21,7 @@ const CategorySection = () => {
           {categories.map((category) => {
             const IconComponent = LucideIcons[category.icon];
             return (
-              <motion.div
+              <Motion.div
                 key={category.id}
                 whileHover={{ y: -5 }}
                 className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-premium transition-all duration-300 text-center cursor-pointer group"
@@ -31,7 +32,7 @@ const CategorySection = () => {
                 <h3 className="text-lg font-bold text-gray-900 group-hover:text-primary transition-colors">
                   {category.name}
                 </h3>
-              </motion.div>
+              </Motion.div>
             );
           })}
         </div>
